@@ -1,0 +1,143 @@
+/* NEXORA Gaming Store */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #090b12;
+    --surface: #141824;
+    --accent: #8b5cf6;
+    --text: #ffffff;
+    --muted: #a1a1aa;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: var(--surface);
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #292d3b;
+}
+
+header h1 {
+    color: var(--accent);
+    font-size: 28px;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    margin-left: 22px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #17132c, #090b12);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #7040d8;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 65px 8%;
+}
+
+h2 {
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: var(--surface);
+    border: 1px solid #292d3b;
+    border-radius: 14px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+}
+
+.card h3 {
+    margin: 12px 0;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+.price {
+    color: #a78bfa;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: var(--muted);
+    border-top: 1px solid #292d3b;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
